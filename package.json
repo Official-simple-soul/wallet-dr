@@ -1,0 +1,27 @@
+{
+  "name": "wallet-dr",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Full-stack smart contract starter with Hardhat + ethers.js + React",
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "build": "npm run build --workspace frontend && npm run compile --workspace contracts",
+    "test": "npm run test --workspace contracts",
+    "lint": "npm run lint --workspace frontend",
+    "contracts:compile": "npm run compile --workspace contracts",
+    "contracts:test": "npm run test --workspace contracts",
+    "contracts:deploy:local": "npm run deploy:local --workspace contracts"
+  },
+  "keywords": [
+    "solidity",
+    "hardhat",
+    "ethers",
+    "react",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ]
+}
